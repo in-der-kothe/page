@@ -9,18 +9,21 @@ Tags: Müll, Kazan
 
 Wir möchten mit dir Müllsammenlen
 
-Zum Ausklang des Jahres möchten wir gemeinsam mit allen Freundinnen und Freunden des Kulturzentrums in der Kothe das neue Jahr willkommen heißen.
+Gemeinsam mit allen Freundinnen und Freunden des Kulturzentrums möchten wir einen Samstagnachmittag an der frischen Luft verbringen und dabei unserer Umgebung etwas Gutes tun.
 
-In gemütlicher Atmosphäre kommen wir am Lagerfeuer zusammen, singen, musizieren, spielen und verbringen den Abend miteinander. Außerdem kochen wir gemeinsam etwas im Kazan und essen zusammen. Wer mag, tanzt Tango oder geht in die Sauna.
+Wir treffen uns am Samstag Nachmittag vor dem REWE und ziehen von dort gemeinsam los, um unsere Nachbarschaft von herumliegendem Müll zu befreien. Dabei können wir uns unterhalten, gemeinsam unterwegs sein und ganz nebenbei einen kleinen Beitrag für eine saubere Umwelt leisten.
 
-Wenn du Gitarre oder ein anderes Instrument spielst, bring es sehr gerne mit!
+Bitte bring eine Warnweste und, wenn vorhanden, geeignete Handschuhe mit.
 
-Ihr seid herzlich eingeladen, auch Freundinnen und Freunde mitzubringen. Bitte gebt uns vorab kurz Bescheid, ob ihr kommt und ob ihr jemanden begleitet, damit wir besser planen können.
+Nach getaner Arbeit kommen wir bei uns im Kulturzentrum in gemütlicher Atmosphäre zusammen. Marc kocht für uns alle leckeres Plov, und wir lassen den Tag beim gemeinsamen Essen und netten Gesprächen ausklingen.
+
+Ihr seid herzlich eingeladen, auch Freundinnen und Freunde sowie eure Kinder mitzubringen. Bitte gebt uns vorab kurz Bescheid, ob ihr kommt und wen ihr mitbringt, damit wir besser planen können.
 
 ## Essen & Spenden
-Bitte bring kein Essen oder Ähnliches mit – anstattdessen freuen wir uns über eine Spende in unseren Sparpandabär. Davon kaufen wir z.B. ein, was wir gemeinsam im Kazan kochen. Falls du besondere Wünsche ans Essen hast oder eine tolle Idee für ein Rezept, lass es uns einfach wissen!
 
-Wir freuen uns sehr auf einen warmen, lebendigen Jahresabschluss mit euch!
+Bitte bring kein Essen oder Ähnliches mit – stattdessen freuen wir uns über eine freiwillige Spende in unseren Sparpandabär. Davon kaufen wir unter anderem die Zutaten für unser gemeinsames Essen.
+
+Wir freuen uns sehr auf einen schönen, sinnvollen Samstagnachmittag mit euch – auf viele helfende Hände, gute Gespräche und natürlich leckeres Plov!
 
 __Eure Xiaofei und Marc__
 
