@@ -5,7 +5,7 @@ Slug: muell-2026-12
 lang: de
 Tags: Müll, Kazan
 
-![Kothe mit Kazan](/images/muelltag.png)
+![Kothe mit Kazan](/images/muellsammeln-van-gogh.jpg)
 
 # Wir möchten mit dir Müll sammeln!
 
