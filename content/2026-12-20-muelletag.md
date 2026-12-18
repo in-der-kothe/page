@@ -11,7 +11,7 @@ Tags: Müll, Kazan
 
 Gemeinsam mit allen Freundinnen und Freunden des Kulturzentrums möchten wir am Sonntag, den 20. Dezember 2026 (4. Advent), einen Nachmittag an der frischen Luft verbringen und dabei unserer Umgebung etwas Gutes tun.
 
-Wir treffen uns am Nachmittag vor dem REWE und ziehen von dort gemeinsam los, um unsere Nachbarschaft von herumliegendem Müll zu befreien. Dabei können wir uns unterhalten, gemeinsam unterwegs sein und ganz nebenbei einen kleinen Beitrag für eine saubere Umwelt leisten.
+Wir treffen uns um 14 Uhr vor dem Eingang des REWE und ziehen von dort gemeinsam los, um unsere Nachbarschaft von herumliegendem Müll zu befreien. Dabei können wir uns unterhalten, gemeinsam unterwegs sein und ganz nebenbei einen kleinen Beitrag für eine saubere Umwelt leisten.
 
 Bitte bring eine Warnweste und, wenn vorhanden, geeignete Handschuhe mit.
 
