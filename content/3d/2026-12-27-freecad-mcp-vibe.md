@@ -10,7 +10,7 @@ Tags: FreeCAD, MCP, CAD, 3D, Mistral, Vibe, KI
 
 # FreeCAD per MCP steuern – Schritt für Schritt mit Mistral Vibe
 
-Ich habe angefangen, CAD-Modelle nicht mehr nur von Hand in FreeCAD zu zeichnen, sondern die Entwicklung einem KI-Agenten zu überlassen: Ich beschreibe in natürlicher Sprache, was ich haben möchte, und der Agent konstruiert das Modell in FreeCAD – inklusive Export als STL/STEP. Das Werkzeug dafür ist **MCP** (Model Context Protocol): ein offener Standard, über den LLM-Clients Werkzeuge wie einen FreeCAD-Server ansprechen können. Ich nutze dafür **Vibe**, die CLI von Mistral. Weil MCP offen ist, sollte derselbe FreeCAD-Server auch mit anderen LLM-Clients funktionieren, die MCP unterstützen (z. B. Claude Code, Codex oder Gemini CLI) – die Einrichtung dort ist analog, nur der Client-Teil differsiert.
+Ich habe angefangen, CAD-Modelle nicht mehr nur von Hand in FreeCAD zu erstellen, sondern die Entwicklung einem KI-Agenten zu überlassen: Ich beschreibe in natürlicher Sprache, was ich haben möchte, und der Agent konstruiert das Modell in FreeCAD – inklusive Export als STL/STEP. Das Werkzeug dafür ist **MCP** (Model Context Protocol): ein offener Standard, über den LLM-Clients Werkzeuge wie einen FreeCAD-Server ansprechen können. Ich nutze dafür **Vibe**, die CLI von Mistral. Weil MCP offen ist, sollte derselbe FreeCAD-Server auch mit anderen LLM-Clients funktionieren, die MCP unterstützen (z. B. Claude Code, Codex oder Gemini CLI) – die Einrichtung dort ist analog, nur der Client-Teil differsiert.
 
 In diesem Post zeige ich Schritt für Schritt, wie ich eine FreeCAD-Instanz per MCP bediene.
 
